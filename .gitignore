@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+_site/
+data/new_items.json
+.DS_Store

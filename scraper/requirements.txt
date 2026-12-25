@@ -1,0 +1,1 @@
+# Zero external packages required — scraper/fetch_ibps.py uses Python 3.12 standard library only.

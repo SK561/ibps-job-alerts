@@ -1,0 +1,17 @@
+{
+  "last_run_at": "2026-12-25T04:30:00Z",
+  "status": "seed",
+  "schedule": "Every 2 hours (cron: 17 */2 * * *)",
+  "new_items_added": 14,
+  "total_items": 14,
+  "pages_scraped": 0,
+  "sources": [
+    {
+      "name": "IBPS Official Website (ibps.in)",
+      "status": "pending_first_action",
+      "items_found": 0,
+      "note": "Initial verified seed loaded. Connect GitHub Actions to begin 2-hour live syncing."
+    }
+  ],
+  "errors": []
+}
