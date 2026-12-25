@@ -59,8 +59,8 @@ jobs:
           if ! git diff --staged --quiet; then
             COUNT=$(python -c "import json; print(json.load(open('data/status.json')).get('new_items_added', 0))")
             git commit -m "chore(data): auto-update IBPS feed (+${COUNT} new) [skip ci]"
-            git pull --rebase origin "$TARGET_BRANCH" || true
-            git push origin "HEAD:${TARGET_BRANCH}"
+            git pull --rebase --autostash origin "$TARGET_BRANCH"
+            git push origin "HEAD:${TARGET_BRANCH}" || echo "Push skipped (concurrent update or branch policy); Pages artifact still deploys fresh data."
           else
             echo "No new IBPS updates detected; skipping git commit (status.json still deployed to Pages)."
           fi
