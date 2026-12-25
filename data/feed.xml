@@ -2,121 +2,409 @@
 <rss version="2.0">
   <channel>
     <title>IBPS Job Alerts — Automated Category Updates</title>
-    <link>https://www.ibps.in/</link>
+    <link>https://SK561.github.io/ibps-job-alerts/</link>
     <description>Auto-updated every 2 hours via GitHub Actions with latest IBPS notifications, admit cards, call letters, results, and scorecards.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:42:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:58:22 +0000</lastBuildDate>
     <item>
-      <title>[Clerk / CSA] Scores of Online Preliminary Examination for CRP-CSA-XVI (Customer Service Associate / Clerk) — Prelims Scorecard Out</title>
-      <link>https://ibpsreg.ibps.in/csaxvijul26/</link>
-      <guid isPermaLink="false">ibps-csa-xvi-scorecard-dec26</guid>
-      <category>Results &amp; Scorecards</category>
-      <description>Preliminary exam scorecard and state-wise/category-wise cut-off marks for CRP CSA-XVI (conducted 10 &amp; 11 Oct 2026).</description>
-      <pubDate>Wed, 23 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clerk / CSA] Corrigendum &amp; Annexure I: Indicative Vacancies Revised to 14,353 Posts under CRP-CSA-XVI (Customer Service Associate)</title>
-      <link>https://www.ibps.in/</link>
-      <guid isPermaLink="false">ibps-csa-xvi-corrigendum-vacancies-dec26</guid>
-      <category>Latest Jobs &amp; Notifications</category>
-      <description>Updated indicative vacancies raised from 11,663 to 14,353 across participating Public Sector Banks.</description>
-      <pubDate>Wed, 23 Dec 2026 10:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clerk / CSA] Notice Dated 23.12.2026: Process for Arriving at Scores &amp; Instructions for CRP-CSA-XVI Online Main Examination</title>
-      <link>https://www.ibps.in/</link>
-      <guid isPermaLink="false">ibps-csa-xvi-mains-notice-dec26</guid>
+      <title>[Clerk / CSA] CRP CSA(Customer Service Associates)</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre/</link>
+      <guid isPermaLink="false">ibps-42e64511ed28</guid>
       <category>Important Notices</category>
-      <description>Official normalization methodology notice and checklist of documents to carry for the Main exam on 27 Dec 2026.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[Clerk / CSA] Online Main Exam Call Letter &amp; Information Handout for CRP-CSA-XVI (Customer Service Associate) — Exam on 27 Dec 2026</title>
-      <link>https://ibpsreg.ibps.in/csaxvijul26/</link>
-      <guid isPermaLink="false">ibps-csa-xvi-mains-call-letter-dec26</guid>
-      <category>Admit Card &amp; Call Letter</category>
-      <description>Download Mains admit card and official Information Handout. Carry stamped Prelims call letter and valid photo ID.</description>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[RRB] Scores of Online Preliminary Examination for CRP-RRBs-XV Officers (Scale-I) — Prelims Scorecard &amp; Cut-Off</title>
-      <link>https://ibpsreg.ibps.in/rrbxvaug26/scyda_dec26/downloadstart.php</link>
-      <guid isPermaLink="false">ibps-rrb-xv-po-scorecard-dec26</guid>
-      <category>Results &amp; Scorecards</category>
-      <description>Check section-wise scores, normalized marks, and state/category cut-offs for RRB Officer Scale-I Prelims (21 &amp; 22 Nov 2026).</description>
-      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[RRB] Link for Capturing Aadhaar Consent / Verification under CRP-RRBs-XV Group A Officers (Scale-I, II &amp; III)</title>
-      <link>https://ibpsreg.ibps.in/rrbxvaug26/dcad_dec26/</link>
-      <guid isPermaLink="false">ibps-rrb-xv-aadhaar-dec26</guid>
+      <title>[PO / MT] CRP-PO/MTs-XVI</title>
+      <link>https://www.ibps.in/index.php/management-trainees-xvi/</link>
+      <guid isPermaLink="false">ibps-361bce9db790</guid>
       <category>Important Notices</category>
-      <description>Candidate portal to submit Aadhaar verification details for CRP-RRBs-XV Group A Officers.</description>
-      <pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+      <description>Category: Important Notices | Exam: PO / MT | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[Clerk / CSA] Result Status of Online Preliminary Examination for CRP-CSA-XVI (Customer Service Associate / Clerk)</title>
-      <link>https://ibpsreg.ibps.in/csaxvijul26/</link>
-      <guid isPermaLink="false">ibps-csa-xvi-prelims-result-dec26</guid>
-      <category>Results &amp; Scorecards</category>
-      <description>Qualifying status for Online Main Examination scheduled on 27 Dec 2026. Login with Registration/Roll No. &amp; DOB/Password.</description>
-      <pubDate>Thu, 17 Dec 2026 12:15:00 +0000</pubDate>
+      <title>[Clerk / CSA] Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-CSA-XVI</title>
+      <link>https://ibpsreg.ibps.in/csaxvijul26/dcaadh_dec26/</link>
+      <guid isPermaLink="false">ibps-d149e1f87e13</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[RRB] Online Main Exam Call Letter for CRP-RRBs-XV Officers Scale-I &amp; Single Exam Officers Scale-II/III</title>
-      <link>https://ibpsreg.ibps.in/rrbxvaug26/</link>
-      <guid isPermaLink="false">ibps-rrb-xv-po-mains-admit-dec26</guid>
-      <category>Admit Card &amp; Call Letter</category>
-      <description>Phase-II Mains / Single Exam admit card for Group A Officers under CRP-RRBs-XV (Exam date: 20 Dec 2026).</description>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <title>[Clerk / CSA] CRP-CSA-XVI</title>
+      <link>https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf</link>
+      <guid isPermaLink="false">ibps-bed73ac4ab0a</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[RRB] Result Status of Online Preliminary Examination for CRP-RRBs-XV Officers (Scale-I)</title>
-      <link>https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/downloadstart.php</link>
-      <guid isPermaLink="false">ibps-rrb-xv-po-prelims-result-dec26</guid>
-      <category>Results &amp; Scorecards</category>
-      <description>Preliminary examination qualifying status declared for CRP-RRBs-XV Officer Scale-I recruitment.</description>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+      <title>[Other / General] Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/cabocdonov26/</link>
+      <guid isPermaLink="false">ibps-652a2356a226</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[PO / MT] Download Interview Call Letter for CRP-PO/MT-XVI (Probationary Officers / Management Trainees) — Interviews from 8 Dec 2026</title>
-      <link>https://ibpsreg.ibps.in/crppoxvijun26/</link>
-      <guid isPermaLink="false">ibps-po-xvi-interview-call-letter-dec26</guid>
-      <category>Admit Card &amp; Call Letter</category>
-      <description>Interview call letter and document upload instructions for shortlisted CRP PO/MT-XVI candidates.</description>
-      <pubDate>Thu, 03 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[RRB] CRP-RRBs-XV Recruitment Portal: Group B Office Assistants (Multipurpose) — 8,222 Vacancies (Mains: 30 Jan 2027)</title>
-      <link>https://ibpsreg.ibps.in/rrboaxvaug26/</link>
-      <guid isPermaLink="false">ibps-rrb-xv-oa-portal-aug26</guid>
+      <title>[Other / General] RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/rcffodec26/</link>
+      <guid isPermaLink="false">ibps-3717cdbb0e58</guid>
       <category>Latest Jobs &amp; Notifications</category>
-      <description>Official portal for RRB Clerk / Office Assistant (Multipurpose). Prelims completed Dec 2026; Mains scheduled for 30 Jan 2027.</description>
-      <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[SO] CRP-SPL-XVI Recruitment Portal: Specialist Officers in Participating Banks (Application Reprint Open till 15 Jan 2027)</title>
-      <link>https://ibpsreg.ibps.in/crpspxvimy26/</link>
-      <guid isPermaLink="false">ibps-so-xvi-portal-jul26</guid>
+      <title>[Other / General] RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26</title>
+      <link>https://ibpsreg.ibps.in/rcflocedec26/</link>
+      <guid isPermaLink="false">ibps-97a929610e39</guid>
       <category>Latest Jobs &amp; Notifications</category>
-      <description>Common Recruitment Process for Specialist Officers (IT, AFO, Rajbhasha, Law, HR, Marketing). Last date for printing application: 15 Jan 2027.</description>
-      <pubDate>Wed, 01 Jul 2026 10:00:00 +0000</pubDate>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[Other / General] IBPS Candidate Grievance Redressal System (CGRS) — Post Exam Query &amp; Objection Tracking Portal</title>
+      <title>[Other / General] NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26</title>
+      <link>https://ibpsreg.ibps.in/nabrdamdec26/</link>
+      <guid isPermaLink="false">ibps-d7a61a2b931b</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26</title>
+      <link>https://ibpsreg.ibps.in/ippblmay26/</link>
+      <guid isPermaLink="false">ibps-0c355c58f4e4</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] RCF Recruitment of Various Posts Registration From 19-Dec-26</title>
+      <link>https://ibpsreg.ibps.in/rcflvapdec26/</link>
+      <guid isPermaLink="false">ibps-403f2787ab98</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26</title>
+      <link>https://ibpsreg.ibps.in/bomgeooct26/</link>
+      <guid isPermaLink="false">ibps-7b96c833c8bf</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/crnssbloct26/</link>
+      <guid isPermaLink="false">ibps-40786deab10c</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Clerk / CSA | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/nseclnove26/</link>
+      <guid isPermaLink="false">ibps-d6fdbbbad629</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/ippbcsenov26/</link>
+      <guid isPermaLink="false">ibps-7f940dfb1166</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] DPA Recruitment of AEE and ATM Registration From 05-Dec-2026</title>
+      <link>https://ibpsreg.ibps.in/dpaaaesep26/</link>
+      <guid isPermaLink="false">ibps-32daf05a42c7</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026</title>
+      <link>https://ibpsreg.ibps.in/sbirajmoct26/</link>
+      <guid isPermaLink="false">ibps-1e592dfd813e</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] Candidate Grievance Lodging and Redressal Mechanism &gt;</title>
       <link>https://cgrs.ibps.in/</link>
-      <guid isPermaLink="false">ibps-cgrs-objection-dec26</guid>
+      <guid isPermaLink="false">ibps-40c7d51897ff</guid>
       <category>Important Notices</category>
-      <description>Official grievance portal for CRP PO/MT-XVI, CRP RRB-XV, and CRP SPL-XV post-examination queries.</description>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Category: Important Notices | Exam: Other / General | Source: cgrs.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
     <item>
-      <title>[Other / General] Caution / Fraud Alert 2026: Official Warning Against Fake Websites, Logos &amp; Fraudulent Platforms Misusing IBPS Name</title>
-      <link>https://www.ibps.in/</link>
-      <guid isPermaLink="false">ibps-fraud-alert-2026</guid>
+      <title>[Clerk / CSA] CRP CSA (Customer Service Associate) XVI</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xvi/</link>
+      <guid isPermaLink="false">ibps-343da7757f3b</guid>
       <category>Important Notices</category>
-      <description>Always verify recruitment notifications, admit cards, and results exclusively on www.ibps.in and ibpsreg.ibps.in.</description>
-      <pubDate>Mon, 27 Apr 2026 12:00:00 +0000</pubDate>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP CSA (Customer Service Associate) XV</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xv/</link>
+      <guid isPermaLink="false">ibps-57d42fa0909f</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP Clerical Cadre XIV</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xiv</link>
+      <guid isPermaLink="false">ibps-2e7025f3668a</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP Clerical Cadre XIII</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xiii/</link>
+      <guid isPermaLink="false">ibps-c06c1730b3ca</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP Clerical Cadre XII</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xii/</link>
+      <guid isPermaLink="false">ibps-86dd95dd72fd</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP Clerical Cadre XI</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xi/</link>
+      <guid isPermaLink="false">ibps-361eab72a7b8</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] CRP Clerical Cadre X</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-x/</link>
+      <guid isPermaLink="false">ibps-6d76e9ed0b03</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XVI</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xvi/</link>
+      <guid isPermaLink="false">ibps-69934364794c</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XV</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xv/</link>
+      <guid isPermaLink="false">ibps-d7bcd60bad0b</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XIV</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xiv/</link>
+      <guid isPermaLink="false">ibps-624c3d0abd3a</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XIII</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xiii/</link>
+      <guid isPermaLink="false">ibps-0a38134b195a</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XII</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xii/</link>
+      <guid isPermaLink="false">ibps-d2cf2b918738</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer XI</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-xi/</link>
+      <guid isPermaLink="false">ibps-77140e3ee241</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] CRP Specialist Officer X</title>
+      <link>https://www.ibps.in/index.php/specialist-officers-x/</link>
+      <guid isPermaLink="false">ibps-a8dc7a6caa1e</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] VIEW</title>
+      <link>https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf</link>
+      <guid isPermaLink="false">ibps-67750da00a6f</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Other / General | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks XV</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xv/</link>
+      <guid isPermaLink="false">ibps-5fc8d8b3bcd8</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks XIV</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xiv/</link>
+      <guid isPermaLink="false">ibps-2fc37cd876b2</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks XIII</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xiii/</link>
+      <guid isPermaLink="false">ibps-ac422f7ad83d</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks XII</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xii/</link>
+      <guid isPermaLink="false">ibps-a1ba783c1500</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks XI</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xi</link>
+      <guid isPermaLink="false">ibps-93b458aaa299</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks X</title>
+      <link>https://www.ibps.in/index.php/rural-bank-x/</link>
+      <guid isPermaLink="false">ibps-6953b6b6ba9d</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] CRP Regional Rural Banks IX</title>
+      <link>https://www.ibps.in/index.php/rural-bank-ix/</link>
+      <guid isPermaLink="false">ibps-96189f2efdb3</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] 24 Dec 26 Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-CSA-XVI</title>
+      <link>https://ibpsreg.ibps.in/csaxvijul26/dcaadh_dec26/</link>
+      <guid isPermaLink="false">ibps-baf3bbdf8bae</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibpsreg.ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] 23 Dec 26 Scores of Online Preliminary Examination for CRP-CSA-XVI</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xvi/</link>
+      <guid isPermaLink="false">ibps-f0fc9b31e295</guid>
+      <category>Results &amp; Scorecards</category>
+      <description>Category: Results &amp; Scorecards | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] 21 Dec 26 Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant &amp; Programming Assistant on Regular Basis</title>
+      <link>https://www.ibps.in/index.php/careers/</link>
+      <guid isPermaLink="false">ibps-631ff978aec4</guid>
+      <category>Admit Card &amp; Call Letter</category>
+      <description>Category: Admit Card &amp; Call Letter | Exam: Other / General | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] 19 Dec 26 Online Main Exam Call Letter for CRP-CSA-XVI</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xvi/</link>
+      <guid isPermaLink="false">ibps-3cfcc92d52f5</guid>
+      <category>Admit Card &amp; Call Letter</category>
+      <description>Category: Admit Card &amp; Call Letter | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] 18 Dec 26 Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xv/</link>
+      <guid isPermaLink="false">ibps-845b07b1cd36</guid>
+      <category>Results &amp; Scorecards</category>
+      <description>Category: Results &amp; Scorecards | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] 15 Dec 26 Renewal of Redhat Enterprise Linux Licenses</title>
+      <link>https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf</link>
+      <guid isPermaLink="false">ibps-3de2a386023d</guid>
+      <category>Important Notices</category>
+      <description>Category: Important Notices | Exam: Other / General | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clerk / CSA] 15 Dec 26 Provisional Allotment under Reserve List for CRP-CSA-XV</title>
+      <link>https://www.ibps.in/index.php/clerical-cadre-xv/</link>
+      <guid isPermaLink="false">ibps-94993403a773</guid>
+      <category>Results &amp; Scorecards</category>
+      <description>Category: Results &amp; Scorecards | Exam: Clerk / CSA | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[RRB] 30 Nov 26 Provisional Allotment under Reserve List for CRP-RRBs–XIV-Officer Scale –I, II &amp; III</title>
+      <link>https://www.ibps.in/index.php/rural-bank-xiv/</link>
+      <guid isPermaLink="false">ibps-9932f77eff92</guid>
+      <category>Results &amp; Scorecards</category>
+      <description>Category: Results &amp; Scorecards | Exam: RRB | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[PO / MT] 01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI</title>
+      <link>https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf</link>
+      <guid isPermaLink="false">ibps-25fb605392d8</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: PO / MT | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] 01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI</title>
+      <link>https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf</link>
+      <guid isPermaLink="false">ibps-7014b90de40a</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SO] 30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI</title>
+      <link>https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf</link>
+      <guid isPermaLink="false">ibps-40d00c146840</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: SO | Source: ibps.in</description>
+      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
