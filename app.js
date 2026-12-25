@@ -337,7 +337,10 @@
       state.savedOnly;
 
     bar.hidden = !hasFilter;
-    if (!hasFilter) return;
+    if (!hasFilter) {
+      text.textContent = "";
+      return;
+    }
 
     const parts = [];
     if (state.exam !== "all") parts.push(state.exam);
@@ -580,7 +583,13 @@
 
       if (updatesRes.ok) {
         const payload = await updatesRes.json();
-        state.updates = Array.isArray(payload.updates) ? payload.updates : [];
+        state.updates = Array.isArray(payload.updates)
+          ? payload.updates.sort((a, b) => {
+              const dateDiff = parseDateValue(b.published_date) - parseDateValue(a.published_date);
+              if (dateDiff !== 0) return dateDiff;
+              return parseDateValue(b.first_seen) - parseDateValue(a.first_seen);
+            })
+          : [];
       }
       if (statusRes.ok) {
         state.status = await statusRes.json();

@@ -129,6 +129,23 @@
       "summary": "Qualifying status for Online Main Examination scheduled on 27 Dec 2026. Login with Registration/Roll No. & DOB/Password."
     },
     {
+      "id": "ibps-cgrs-objection-dec26",
+      "title": "IBPS Candidate Grievance Redressal System (CGRS) — Post Exam Query & Objection Tracking Portal",
+      "url": "https://cgrs.ibps.in/",
+      "category": "important-notices",
+      "exam": "Other / General",
+      "crp_cycle": null,
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-15T08:00:00Z",
+      "last_seen": "2026-12-25T04:30:00Z",
+      "source": "cgrs.ibps.in",
+      "source_type": "official",
+      "link_type": "Portal",
+      "vacancies": null,
+      "verified": true,
+      "summary": "Official grievance portal for CRP PO/MT-XVI, CRP RRB-XV, and CRP SPL-XV post-examination queries."
+    },
+    {
       "id": "ibps-rrb-xv-po-mains-admit-dec26",
       "title": "Online Main Exam Call Letter for CRP-RRBs-XV Officers Scale-I & Single Exam Officers Scale-II/III",
       "url": "https://ibpsreg.ibps.in/rrbxvaug26/",
@@ -212,23 +229,6 @@
       "vacancies": null,
       "verified": true,
       "summary": "Common Recruitment Process for Specialist Officers (IT, AFO, Rajbhasha, Law, HR, Marketing). Last date for printing application: 15 Jan 2027."
-    },
-    {
-      "id": "ibps-cgrs-objection-dec26",
-      "title": "IBPS Candidate Grievance Redressal System (CGRS) — Post Exam Query & Objection Tracking Portal",
-      "url": "https://cgrs.ibps.in/",
-      "category": "important-notices",
-      "exam": "Other / General",
-      "crp_cycle": null,
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-15T08:00:00Z",
-      "last_seen": "2026-12-25T04:30:00Z",
-      "source": "cgrs.ibps.in",
-      "source_type": "official",
-      "link_type": "Portal",
-      "vacancies": null,
-      "verified": true,
-      "summary": "Official grievance portal for CRP PO/MT-XVI, CRP RRB-XV, and CRP SPL-XV post-examination queries."
     },
     {
       "id": "ibps-fraud-alert-2026",
