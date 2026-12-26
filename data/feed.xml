@@ -5,7 +5,7 @@
     <link>https://SK561.github.io/ibps-job-alerts/</link>
     <description>Auto-updated every 2 hours via GitHub Actions with latest IBPS notifications, admit cards, call letters, results, and scorecards.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:53:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:02:22 +0000</lastBuildDate>
     <item>
       <title>[Clerk / CSA] CRP-CSA-XVI</title>
       <link>https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf</link>
@@ -21,6 +21,14 @@
       <category>Important Notices</category>
       <description>Category: Important Notices | Exam: Other / General | Source: ibpsreg.ibps.in</description>
       <pubDate>Sat, 26 Dec 2026 05:52:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] IOCL Engineer/ Officer CBT Result 2025 - IBPS Online</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxQLXlDd1I0SG9aXzVDWmFDSVhfTDNOa29JcDlDcG81OHJHMGlVcHR6Wkg2T1V3WWFHcE1RSFVJUk1qRldjRkMzaHdfRlpmWHN3T2VYTFMwYVRhMmx3RGVOa1Z1S2U2RHhGbGloTmFSc0RxVlpVR19PWFQxenNjZTZscGlEbFQ0UXk3Z3dvcC1MVXBiRkF5ZkRVZGVMeHo2QQ?oc=5</link>
+      <guid isPermaLink="false">ibps-4e695650e4e1</guid>
+      <category>Results &amp; Scorecards</category>
+      <description>Reported via ibps. Always confirm details directly on www.ibps.in.</description>
+      <pubDate>Sat, 26 Dec 2026 13:01:34 +0000</pubDate>
     </item>
     <item>
       <title>[Clerk / CSA] CRP CSA(Customer Service Associates)</title>
@@ -396,14 +404,6 @@
       <guid isPermaLink="false">ibps-9932f77eff92</guid>
       <category>Results &amp; Scorecards</category>
       <description>Category: Results &amp; Scorecards | Exam: RRB | Source: ibps.in</description>
-      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[PO / MT] 01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI</title>
-      <link>https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf</link>
-      <guid isPermaLink="false">ibps-25fb605392d8</guid>
-      <category>Latest Jobs &amp; Notifications</category>
-      <description>Category: Latest Jobs &amp; Notifications | Exam: PO / MT | Source: ibps.in</description>
       <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
   </channel>
