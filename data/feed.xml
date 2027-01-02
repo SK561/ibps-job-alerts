@@ -5,7 +5,23 @@
     <link>https://SK561.github.io/ibps-job-alerts/</link>
     <description>Auto-updated every 2 hours via GitHub Actions with latest IBPS notifications, admit cards, call letters, results, and scorecards.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:37:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:13:33 +0000</lastBuildDate>
+    <item>
+      <title>[Other / General] Advertisement</title>
+      <link>https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf</link>
+      <guid isPermaLink="false">ibps-854eae975312</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibps.in</description>
+      <pubDate>Sat, 02 Jan 2027 06:12:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Other / General] VIEW</title>
+      <link>https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf</link>
+      <guid isPermaLink="false">ibps-a9fd512de813</guid>
+      <category>Latest Jobs &amp; Notifications</category>
+      <description>Category: Latest Jobs &amp; Notifications | Exam: Other / General | Source: ibps.in</description>
+      <pubDate>Sat, 02 Jan 2027 06:12:27 +0000</pubDate>
+    </item>
     <item>
       <title>[Other / General] Advertisement</title>
       <link>https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf</link>
@@ -388,22 +404,6 @@
       <guid isPermaLink="false">ibps-42e64511ed28</guid>
       <category>Important Notices</category>
       <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibps.in</description>
-      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[PO / MT] CRP-PO/MTs-XVI</title>
-      <link>https://www.ibps.in/index.php/management-trainees-xvi/</link>
-      <guid isPermaLink="false">ibps-361bce9db790</guid>
-      <category>Important Notices</category>
-      <description>Category: Important Notices | Exam: PO / MT | Source: ibps.in</description>
-      <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clerk / CSA] Link for Capturing Aadhaar Consent / Aadhaar Number for CRP-CSA-XVI</title>
-      <link>https://ibpsreg.ibps.in/csaxvijul26/dcaadh_dec26/</link>
-      <guid isPermaLink="false">ibps-d149e1f87e13</guid>
-      <category>Important Notices</category>
-      <description>Category: Important Notices | Exam: Clerk / CSA | Source: ibpsreg.ibps.in</description>
       <pubDate>Fri, 25 Dec 2026 04:57:28 +0000</pubDate>
     </item>
   </channel>
